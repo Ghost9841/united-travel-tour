@@ -8,13 +8,8 @@ import ValuesSection from './ValuesSelection';
 import InfiniteGallery from './InfiniteGallery';
 import ManualScrollGallery from './ManualScrollGallery';
 import { infiniteImages } from './images';
-import { createMetadata } from "@/lib/seo";
 
 
-export const metadata = createMetadata({
-  title: "About Us",
-  path: "/aboutus",
-});
 
 export default function AboutUsPage() {
   

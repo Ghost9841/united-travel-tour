@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { MapPin, Star, Wifi, Coffee, Car, Dumbbell, Users, Check } from 'lucide-react';
-import { createMetadata } from '@/lib/seo';
+
 
 interface Hotel {
   id: number;
@@ -27,10 +27,7 @@ interface ApiResponse<T> {
   error?: string;
 }
 
-export const metadata = createMetadata({
-  title: "Hotels",
-  path: "/hotels",
-});
+
 
 export default function HotelsListingPage() {
   const [hotels, setHotels] = useState<Hotel[]>([]);
