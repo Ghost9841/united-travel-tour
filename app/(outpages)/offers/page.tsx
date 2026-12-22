@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import HeroOffersCarousel from './CarouselOffers';
 import TrendingRoutes from './TrendingRoutes';
+import { createMetadata } from '@/lib/seo';
 
 type Offer = {
   id: number;
@@ -25,6 +26,11 @@ interface ApiResponse<T> {
   data?: T;
   error?: string;
 }
+
+export const metadata = createMetadata({
+  title: "Special Travel Offers",
+  path: "/offers",
+});
 
 // Adapts a raw Hotel record into the shared Offer shape used by this page
 function hotelToOffer(h: any): Offer {
